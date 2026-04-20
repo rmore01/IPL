@@ -72,7 +72,7 @@ const TopWicketTakers = () => {
 
   return (
     <motion.div
-      className="p-4"
+      className="py-4 pl-3 px-0"
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, amount: 0.25 }}

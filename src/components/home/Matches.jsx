@@ -92,7 +92,7 @@ const Matches = () => {
 
   const renderTablePanel = () => (
     <motion.div
-      className="mt-4 mx-2 w-full px-4 h-auto overflow-x-auto rounded-xl bg-gray-50 dark:bg-slate-900 border border-gray-200 dark:border-slate-700 py-4"
+      className="mt-4 mx-2 w-auto px-4 h-auto overflow-x-auto rounded-xl bg-gray-50 dark:bg-slate-900 border border-gray-200 dark:border-slate-700 py-4"
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, amount: 0.2 }}
@@ -449,7 +449,7 @@ const Matches = () => {
         <div className='w-full md:w-2/3'>
            <Schedule />
         </div>
-        <div className='w-full md:w-4/12 px-4  mx-2 '>
+        <div className='w-full md:w-4/12'>
             {selectedMatchTeam.length > 0 ? renderTablePanel() : (
             <div className="w-full h-1/3 overflow-x-auto rounded-xl bg-gray-50 dark:bg-slate-900 border border-gray-200 dark:border-slate-700 py-4 flex justify-center items-center">
                 <p className="text-gray-600 dark:text-gray-300">No data to preview</p>
