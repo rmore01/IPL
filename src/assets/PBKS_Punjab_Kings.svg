@@ -1,0 +1,9 @@
+<svg width="120" height="80" viewBox="0 0 120 80" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="80" rx="6" fill="#ED1C24"/>
+  <rect x="0" y="32" width="120" height="16" fill="#AAAAAA"/>
+  <rect x="57" y="10" width="6" height="50" fill="#C8A400" rx="2"/>
+  <ellipse cx="60" cy="35" rx="16" ry="16" fill="none" stroke="#C8A400" stroke-width="3"/>
+  <path d="M44 28 L60 20 L76 28" fill="none" stroke="#C8A400" stroke-width="2.5"/>
+  <path d="M44 42 L60 50 L76 42" fill="none" stroke="#C8A400" stroke-width="2.5"/>
+  <text x="60" y="76" text-anchor="middle" font-size="8" font-weight="700" fill="white" font-family="sans-serif">PUNJAB KINGS</text>
+</svg>
