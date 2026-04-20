@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="520" viewBox="0 0 390 520">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#9333EA"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#92400E"/>
+      <stop offset="50%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+    <linearGradient id="goldV" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#92400E"/>
+      <stop offset="50%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect width="390" height="520"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <!-- Background -->
+    <rect width="390" height="520" fill="url(#bg)"/>
+
+    <!-- Dark overlay top -->
+    <polygon points="0,0 390,0 390,110 0,75" fill="#1e1b4b" opacity="0.42"/>
+    <!-- Dark overlay bottom -->
+    <polygon points="0,445 390,425 390,520 0,520" fill="#1e1b4b" opacity="0.42"/>
+
+    <!-- Gold borders all 4 sides -->
+    <rect x="0"   y="0"   width="390" height="4" fill="url(#gold)"/>
+    <rect x="0"   y="516" width="390" height="4" fill="url(#gold)"/>
+    <rect x="0"   y="0"   width="4"   height="520" fill="url(#goldV)"/>
+    <rect x="386" y="0"   width="4"   height="520" fill="url(#goldV)"/>
+
+    <!-- Arc lines -->
+    <ellipse cx="195" cy="610" rx="340" ry="215" fill="none" stroke="white" stroke-width="0.6" opacity="0.1"/>
+    <ellipse cx="195" cy="610" rx="255" ry="162" fill="none" stroke="white" stroke-width="0.4" opacity="0.07"/>
+
+    <!-- Stars -->
+    <circle cx="28"  cy="38"  r="1.5" fill="white" opacity="0.55"/>
+    <circle cx="72"  cy="82"  r="1"   fill="white" opacity="0.4"/>
+    <circle cx="18"  cy="158" r="1.5" fill="white" opacity="0.3"/>
+    <circle cx="55"  cy="265" r="1"   fill="white" opacity="0.3"/>
+    <circle cx="362" cy="38"  r="1.5" fill="white" opacity="0.55"/>
+    <circle cx="318" cy="88"  r="1"   fill="white" opacity="0.4"/>
+    <circle cx="372" cy="172" r="1.5" fill="white" opacity="0.3"/>
+    <circle cx="335" cy="265" r="1"   fill="white" opacity="0.3"/>
+    <circle cx="148" cy="20"  r="1"   fill="white" opacity="0.3"/>
+    <circle cx="242" cy="26"  r="1.5" fill="white" opacity="0.25"/>
+    <circle cx="195" cy="490" r="1"   fill="white" opacity="0.3"/>
+
+    <!-- Cricket balls -->
+    <circle cx="46"  cy="118" r="22" fill="#7C2D12" opacity="0.3"/>
+    <path d="M30 111 Q46 105 62 111" fill="none" stroke="#FFD700" stroke-width="0.9" opacity="0.32"/>
+    <path d="M28 119 Q46 113 64 119" fill="none" stroke="#FFD700" stroke-width="0.9" opacity="0.32"/>
+    <path d="M30 127 Q46 121 62 127" fill="none" stroke="#FFD700" stroke-width="0.9" opacity="0.32"/>
+    <circle cx="344" cy="118" r="22" fill="#7C2D12" opacity="0.3"/>
+    <path d="M328 111 Q344 105 360 111" fill="none" stroke="#FFD700" stroke-width="0.9" opacity="0.32"/>
+    <path d="M326 119 Q344 113 362 119" fill="none" stroke="#FFD700" stroke-width="0.9" opacity="0.32"/>
+    <path d="M328 127 Q344 121 360 127" fill="none" stroke="#FFD700" stroke-width="0.9" opacity="0.32"/>
+
+    <!-- Cricket bats -->
+    <g transform="translate(28,175) rotate(18)">
+      <rect x="-5" y="0" width="10" height="68" rx="5" fill="white" opacity="0.16"/>
+      <rect x="-3" y="68" width="6"  height="38" rx="2" fill="white" opacity="0.11"/>
+    </g>
+    <g transform="translate(362,175) rotate(-18)">
+      <rect x="-5" y="0" width="10" height="68" rx="5" fill="white" opacity="0.16"/>
+      <rect x="-3" y="68" width="6"  height="38" rx="2" fill="white" opacity="0.11"/>
+    </g>
+
+    <!-- Center glow ring -->
+    <circle cx="195" cy="210" r="132" fill="#1e1b4b" opacity="0.42"/>
+    <circle cx="195" cy="210" r="124" fill="none" stroke="#FFD700" stroke-width="1.3" opacity="0.38"/>
+    <circle cx="195" cy="210" r="110" fill="none" stroke="#FFD700" stroke-width="0.4" opacity="0.16"/>
+
+    <!-- IPL -->
+    <text x="195" y="174" text-anchor="middle" font-size="92" font-weight="900" fill="url(#gold)" font-family="Georgia,serif" letter-spacing="-2">IPL</text>
+
+    <!-- T20 -->
+    <text x="195" y="230" text-anchor="middle" font-size="30" font-weight="700" fill="white" font-family="Georgia,serif" letter-spacing="10">T20</text>
+
+    <!-- Gold rule -->
+    <rect x="92" y="242" width="206" height="2" fill="url(#gold)" opacity="0.85"/>
+
+    <!-- Season -->
+    <text x="195" y="272" text-anchor="middle" font-size="13" font-weight="400" fill="#FFD700" font-family="Georgia,serif" letter-spacing="6">SEASON  2025</text>
+
+    <!-- Tagline -->
+    <text x="195" y="298" text-anchor="middle" font-size="10" fill="white" font-family="Georgia,serif" letter-spacing="3" opacity="0.52">YEH HAI CRICKET MERA JAAN</text>
+
+    <!-- Stat cards -->
+    <rect x="16"  y="322" width="108" height="54" rx="6" fill="white" opacity="0.08"/>
+    <rect x="16"  y="322" width="108" height="54" rx="6" fill="none" stroke="#FFD700" stroke-width="0.8" opacity="0.35"/>
+    <text x="70"  y="346" text-anchor="middle" font-size="21" font-weight="700" fill="#FFD700" font-family="Georgia,serif">10</text>
+    <text x="70"  y="364" text-anchor="middle" font-size="10" fill="white" font-family="sans-serif" opacity="0.65">TEAMS</text>
+
+    <rect x="141" y="322" width="108" height="54" rx="6" fill="white" opacity="0.08"/>
+    <rect x="141" y="322" width="108" height="54" rx="6" fill="none" stroke="#FFD700" stroke-width="0.8" opacity="0.35"/>
+    <text x="195" y="346" text-anchor="middle" font-size="21" font-weight="700" fill="#FFD700" font-family="Georgia,serif">74</text>
+    <text x="195" y="364" text-anchor="middle" font-size="10" fill="white" font-family="sans-serif" opacity="0.65">MATCHES</text>
+
+    <rect x="266" y="322" width="108" height="54" rx="6" fill="white" opacity="0.08"/>
+    <rect x="266" y="322" width="108" height="54" rx="6" fill="none" stroke="#FFD700" stroke-width="0.8" opacity="0.35"/>
+    <text x="320" y="343" text-anchor="middle" font-size="11" font-weight="700" fill="#FFD700" font-family="Georgia,serif">MAR–MAY</text>
+    <text x="320" y="362" text-anchor="middle" font-size="11" fill="white" font-family="sans-serif" opacity="0.65">2025</text>
+
+    <!-- Thin gold separator -->
+    <rect x="0" y="392" width="390" height="1" fill="url(#gold)" opacity="0.3"/>
+
+    <!-- Team strip row 1 — 5 teams, each 78px wide -->
+    <rect x="0"   y="393" width="78" height="38" fill="#EAB308"/>
+    <rect x="78"  y="393" width="78" height="38" fill="#1D4ED8"/>
+    <rect x="156" y="393" width="78" height="38" fill="#DC2626"/>
+    <rect x="234" y="393" width="78" height="38" fill="#581C87"/>
+    <rect x="312" y="393" width="78" height="38" fill="#2563EB"/>
+
+    <text x="39"  y="417" text-anchor="middle" font-size="11" font-weight="700" fill="#1e1b4b" font-family="sans-serif">CSK</text>
+    <text x="117" y="417" text-anchor="middle" font-size="11" font-weight="700" fill="white"   font-family="sans-serif">MI</text>
+    <text x="195" y="417" text-anchor="middle" font-size="11" font-weight="700" fill="white"   font-family="sans-serif">RCB</text>
+    <text x="273" y="417" text-anchor="middle" font-size="11" font-weight="700" fill="#FFD700" font-family="sans-serif">KKR</text>
+    <text x="351" y="417" text-anchor="middle" font-size="11" font-weight="700" fill="white"   font-family="sans-serif">DC</text>
+
+    <!-- Team strip row 2 — 5 teams -->
+    <rect x="0"   y="431" width="78" height="38" fill="#EF4444"/>
+    <rect x="78"  y="431" width="78" height="38" fill="#EC4899"/>
+    <rect x="156" y="431" width="78" height="38" fill="#F97316"/>
+    <rect x="234" y="431" width="78" height="38" fill="#06B6D4"/>
+    <rect x="312" y="431" width="78" height="38" fill="#1E3A5F"/>
+
+    <text x="39"  y="455" text-anchor="middle" font-size="11" font-weight="700" fill="white"   font-family="sans-serif">PBKS</text>
+    <text x="117" y="455" text-anchor="middle" font-size="11" font-weight="700" fill="#1D4ED8" font-family="sans-serif">RR</text>
+    <text x="195" y="455" text-anchor="middle" font-size="11" font-weight="700" fill="#1e1b4b" font-family="sans-serif">SRH</text>
+    <text x="273" y="455" text-anchor="middle" font-size="11" font-weight="700" fill="white"   font-family="sans-serif">LSG</text>
+    <text x="351" y="455" text-anchor="middle" font-size="11" font-weight="700" fill="#FFD700" font-family="sans-serif">GT</text>
+
+    <!-- Row dividers -->
+    <line x1="78"  y1="393" x2="78"  y2="469" stroke="white" stroke-width="0.4" opacity="0.25"/>
+    <line x1="156" y1="393" x2="156" y2="469" stroke="white" stroke-width="0.4" opacity="0.25"/>
+    <line x1="234" y1="393" x2="234" y2="469" stroke="white" stroke-width="0.4" opacity="0.25"/>
+    <line x1="312" y1="393" x2="312" y2="469" stroke="white" stroke-width="0.4" opacity="0.25"/>
+    <line x1="0"   y1="431" x2="390" y2="431" stroke="white" stroke-width="0.4" opacity="0.25"/>
+
+    <!-- Bottom gold rule -->
+    <rect x="0" y="469" width="390" height="1" fill="url(#gold)" opacity="0.3"/>
+
+    <!-- Bottom tagline area -->
+    <text x="195" y="493" text-anchor="middle" font-size="11" font-weight="700" fill="#FFD700" font-family="Georgia,serif" letter-spacing="4">INDIAN PREMIER LEAGUE</text>
+    <text x="195" y="511" text-anchor="middle" font-size="10" fill="white" font-family="sans-serif" letter-spacing="2" opacity="0.5">iplt20.com</text>
+  </g>
+</svg>

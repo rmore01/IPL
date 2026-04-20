@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Responsive Carousel Custom Styles */
+.carousel {
+  position: relative;
+  overflow: visible;
+}
+
+.carousel .carousel-slider {
+  position: relative;
+  margin: auto;
+  background: transparent;
+  overflow: visible;
+}
+
+.carousel button.carousel-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 20;
+  background-color: rgba(59, 130, 246, 0.8) !important;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.carousel button.carousel-button:hover {
+  background-color: rgba(37, 99, 235, 1) !important;
+}
+
+.carousel button.carousel-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.carousel .carousel .dot {
+  display: inline-block;
+  height: 12px;
+  width: 12px;
+  margin: 0 6px;
+  padding: 0;
+  cursor: pointer;
+  border-radius: 50%;
+  background-color: rgba(59, 130, 246, 0.6);
+  transition: background-color 0.3s ease;
+}
+
+.carousel .carousel .dot.active {
+  background-color: rgba(37, 99, 235, 1);
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .carousel button.carousel-button {
+    background-color: rgba(29, 78, 216, 0.8) !important;
+  }
+
+  .carousel button.carousel-button:hover {
+    background-color: rgba(29, 78, 216, 1) !important;
+  }
+}

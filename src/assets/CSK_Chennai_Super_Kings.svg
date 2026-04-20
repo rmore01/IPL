@@ -1,0 +1,11 @@
+<svg width="120" height="80" viewBox="0 0 120 80" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="80" rx="6" fill="#F9CD05"/>
+  <rect width="120" height="22" rx="0" fill="#0081C8" y="58" ry="0"/>
+  <rect width="120" height="22" rx="6" fill="#0081C8" y="58"/>
+  <rect width="120" height="10" fill="#0081C8" y="62"/>
+  <ellipse cx="60" cy="34" rx="18" ry="20" fill="#E6A800"/>
+  <ellipse cx="60" cy="30" rx="11" ry="12" fill="#F9CD05"/>
+  <ellipse cx="60" cy="36" rx="8" ry="6" fill="#E6A800"/>
+  <circle cx="60" cy="26" r="14" fill="none" stroke="#B8860B" stroke-width="4"/>
+  <text x="60" y="74" text-anchor="middle" font-size="9" font-weight="700" fill="white" font-family="sans-serif">CSK</text>
+</svg>
